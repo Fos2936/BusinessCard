@@ -6,10 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -21,7 +19,6 @@ import androidx.compose.material.icons.filled.Phone
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -37,7 +34,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.graphics.Color
 import com.example.businesscard2.ui.theme.BusinessCard2Theme
-import com.example.businesscard2.ui.theme.BusinessCard2Theme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -49,7 +45,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    GreetingImage(
+                    Screen(
                         fullName = stringResource(R.string.full_name),
                         title = stringResource(R.string.title)
                     )
@@ -88,7 +84,7 @@ fun DisplayFullName(fullName: String, title: String, modifier: Modifier = Modifi
 }
 
 @Composable
-fun GreetingImage(fullName: String, title: String, modifier: Modifier = Modifier) {
+fun Screen(fullName: String, title: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.math)
     Column(modifier = modifier.fillMaxSize(),
         verticalArrangement = Arrangement.Center,
@@ -146,9 +142,9 @@ fun ContactInfoRow(icon: androidx.compose.ui.graphics.vector.ImageVector, text: 
 
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun ScreenPreview() {
     BusinessCard2Theme {
-        GreetingImage(
+        Screen(
             fullName = stringResource(R.string.full_name), // ФИО
             title = stringResource(R.string.title) // Описание деятельности
         )
