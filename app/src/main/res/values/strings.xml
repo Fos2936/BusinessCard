@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Businesscard_Golubev_Pogorelov</string>
+    <string name="full_name">James Robert Taylor</string>
+    <string name="title">Mathematical expert focused on solving complex problems through data analysis and logic</string>
+    <string name="Phone">+01 (23) 456 789</string>
+    <string name="Share">\@socialmediahandle</string>
+    <string name="Email">email\@domail.com</string>
+</resources>
